@@ -1,0 +1,336 @@
+@import url("./global.css");
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-blue-gray);
+    padding: 15px 40px;
+}
+
+header img {
+    display: block;
+    max-height: 60px;
+    width: auto;
+}
+
+header nav ul {
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+
+header a {
+    color: var(--color-light);
+    text-decoration: none;
+    font-family: var(--font-title);
+    font-size: var(--font-size-h5);
+    letter-spacing: 1px;
+}
+
+.btn-settings img {
+    max-height: 36px;
+}
+
+/* Faixa superior e Hero */
+.top-bar {
+    height: 45px;
+    background-color: var(--color-deep-blue);
+    border-top: 2px solid var(--color-light);
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-blue-gray);
+    min-height: 440px;
+    padding: 40px 8%;
+    margin-bottom: 35px;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero-content h1,
+.hero-subtitle {
+    font-family: var(--font-title);
+    color: var(--color-light);
+    font-size: var(--font-size-h1);
+    line-height: 1.05;
+    letter-spacing: 2px;
+    margin-bottom: 44px;
+}
+
+.hero-media {
+    align-self: flex-end;
+    margin-bottom: -75px;
+}
+
+.hero-media img {
+    display: block;
+    max-height: 500px;
+    width: auto;
+}
+
+/* Botões */
+.btn-pill {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 10px 48px;
+    font-family: var(--font-title);
+    font-style: italic;
+    font-size: var(--font-size-h6);
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.dark-btn {
+    background-color: var(--color-deep-blue);
+    color: var(--color-light);
+    border: 1px solid var(--color-light);
+}
+
+.blue-btn {
+    background-color: var(--color-blue-gray);
+    color: var(--color-light);
+    padding: 8px 56px;
+    font-size: var(--font-size-body);
+}
+
+/* Secções em caixa */
+.box-section {
+    background-color: var(--color-deep-blue);
+    padding: 24px 5%;
+}
+
+.section-box {
+    background-color: var(--color-blue-gray);
+    border: 2px solid var(--color-light);
+    padding: 36px 48px;
+}
+
+/* Carrossel */
+.carousel-box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 36px 64px;
+}
+
+.carousel-items {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.poster {
+    display: block;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.poster.side {
+    width: 220px;
+    height: 310px;
+}
+
+.poster.featured {
+    width: 270px;
+    height: 390px;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    color: var(--color-light);
+    font-size: 28px;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+.arrow:first-child { left: 16px; }
+.arrow:last-child { right: 16px; }
+
+/* Destaque */
+.highlight-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.highlight-info {
+    max-width: 440px;
+}
+
+.highlight-info h2 {
+    font-family: var(--font-title);
+    color: var(--color-dark);
+    font-size: var(--font-size-h3);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.highlight-info p {
+    font-family: var(--font-body);
+    color: var(--color-dark);
+    font-size: var(--font-size-body);
+    line-height: 1.45;
+    margin-bottom: 28px;
+}
+
+.highlight-img {
+    width: 100%;
+    max-width: 540px;
+    border-radius: 16px;
+}
+
+/* Catálogo */
+.catalog-section {
+    background-color: var(--color-deep-blue);
+    padding: 24px 8% 56px;
+}
+
+.btn-filtrar {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--color-blue-gray);
+    color: var(--color-light);
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-family: var(--font-title);
+    font-style: italic;
+    font-size: var(--font-size-body);
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-bottom: 32px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 210px));
+    justify-content: space-between;
+    gap: 44px 28px;
+}
+
+.card {
+    text-decoration: none;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-family: var(--font-title);
+    color: var(--color-light);
+    font-size: var(--font-size-h5);
+    line-height: 1.05;
+    letter-spacing: 1px;
+}
+
+.catalog-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--color-blue-gray);
+    color: var(--color-light);
+    padding: 40px 8% 24px;
+    font-family: var(--font-body);
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.footer-brand {
+    max-width: 240px;
+}
+
+.footer-brand img {
+    display: block;
+    max-height: 52px;
+    width: auto;
+    margin-bottom: 10px;
+}
+
+.footer-brand h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h6);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.footer-brand p,
+.footer-links a,
+.footer-pay,
+.footer-bottom {
+    font-size: var(--font-size-caption);
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.5;
+}
+
+.footer-links {
+    display: flex;
+    gap: 72px;
+}
+
+.footer-links h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-body);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+}
+
+.footer-social {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.footer-social a {
+    font-family: var(--font-title);
+    font-size: var(--font-size-body);
+    color: var(--color-light);
+}
+
+.footer-bottom {
+    padding-top: 18px;
+}
